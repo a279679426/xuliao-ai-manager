@@ -1,6 +1,8 @@
 # 续聊 · AI 会话管家
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [项目详情](https://a279679426.github.io/xuliao-ai-manager.html)
+
+## 微信聊天太长，换人接手客户前怎么整理未完成的承诺？
 
 把散落在聊天记录里的交付目标、双方承诺和未决事项整理到一起，方便咨询团队在下一次沟通前快速接手。
 

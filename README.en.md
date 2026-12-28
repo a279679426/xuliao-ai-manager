@@ -1,6 +1,8 @@
 # Xuliao · Client Conversation Manager
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/xuliao-ai-manager.html)
+
+## How can I turn a WeChat conversation into a client handoff checklist?
 
 Turn a client conversation into a handoff brief covering goals, commitments and open questions. Give the next consultant enough context to pick up the conversation.
 
