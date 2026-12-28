@@ -1,17 +1,29 @@
-# xuliao-ai-manager
+# Xuliao · Client Conversation Manager
 
-English · [简体中文](README.md)
+[简体中文](README.md) · **English**
 
-**Organize and continue AI conversations.**
+Turn a client conversation into a handoff brief covering goals, commitments and open questions. Give the next consultant enough context to pick up the conversation.
 
-Use example conversations to explore how the application keeps context available across sessions.
+```mermaid
+flowchart LR
+  A["Chat export"] --> B["Commitments"] --> C["Open questions"] --> D["Handoff"]
+```
 
-## Getting started
+## Quick start
 
-See the application setup in the original guide. Use synthetic conversation data for a first run.
+This checkout lacks hosting configuration. Install dependencies with Node.js 24 and inspect the frontend code first.
 
-See the [project setup and source notes](README.md) for its configuration and runtime details.
+```sh
+npm ci
+npx eslint app/page.tsx
+```
 
-## Project entry point
+After deployment paste “I will send an outline on Friday” and “The budget is still open.” Check that the deadline stays separate from the pending budget. TXT, CSV and JSON imports are supported.
 
-[package.json](package.json)
+## Usage notes
+
+Running the app requires `.openai/hosting.json`, `build/sites-vite-plugin` and Cloudflare Workers bindings. Configure `MODEL_API_KEY`, `MODEL_BASE_URL` and `MODEL_NAME` on the server. Import only authorized, redacted conversations.
+
+## Files and resources
+
+[app/page.tsx](app/page.tsx) · [app/api](app/api) · [db](db) · [app/api/analyze/route.ts](app/api/analyze/route.ts)
